@@ -1,0 +1,84 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: board-box;
+}
+
+html {
+  font-family: sans-serif;
+  font-size: 1.1rem;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(30deg, skyblue 40%, white 40%, white 70%, black 70%, black 90%); 
+}
+
+.container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  min-width: 80vw;
+  min-height: 80vh;
+  box-shadow: 5px 5px 10px grey;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+.form {
+  margin: auto 0;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  margin-bottom: 15px;
+  
+}
+
+.input-padding {
+  padding: 5px;
+  font-size: 1.1rem;
+}
+
+.checkbox {
+  display: block;
+}
+
+input[type="checkbox"] {
+  margin: 10px;
+ }
+
+.btn-wrap {
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 15px;
+}
+
+.submit-btn{
+  background-color: black;
+  color: white;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  min-width: 40%;
+}
+
+.hidden {
+  display: none;
+}
+
+.unhide {
+  display: block;
+}

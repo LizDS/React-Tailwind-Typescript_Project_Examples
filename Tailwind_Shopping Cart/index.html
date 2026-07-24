@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Shopping Cart Page</title>
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+  </head>
+  <body>
+    <div id="shopping-cart-container" class="flex flex-col lg:flex-row">
+        <div id="products-container" class="flex flex-col md:flex-row justify-center items-center ">
+          <div class="card py-4 px-4 border-neutral-300 border-2 w-[200px] h-[200px] rounded-lg justify-center items-center mx-auto my-2 flex flex-col gap-y-2 shadow-[0_5px_5px_rgba(0,0,0,0.25)]">
+            <h2 class="text-xl font-semibold mx-auto text-center">Product 1</h2>
+            <p class="quantity mx-auto">1 pc</p>
+            <p class="price mx-auto">$1</p>
+            <button class="remove-button bg-red-500 rounded-lg border-red-600 border-b-4 px-3 py-1 justify-center text-center items-center hover:bg-red-400 active:border-b-0 mx-auto"
+            >
+              Remove
+            </button>
+          </div>
+          <div class="card py-4 px-4 border-neutral-300 border-2 w-[200px] h-[200px] rounded-lg justify-center items-center mx-auto my-2 flex flex-col gap-y-2 shadow-[0_5px_5px_rgba(0,0,0,0.25)]">
+            <h2 class="text-xl font-semibold mx-auto text-center">Product 2</h2>
+            <p class="quantity mx-auto">1 pc</p>
+            <p class="price mx-auto">$1</p>
+            <button class="remove-button bg-red-500 rounded-lg border-red-600 border-b-4 px-3 py-1 justify-center text-center items-center hover:bg-red-400 active:border-b-0 mx-auto"
+            >
+              Remove
+            </button>
+        </div>
+        </div>
+        <div id="order-summary-container" class="card py-4 px-4 border-neutral-300 border-2 w-[200px] h-[200px] rounded-lg justify-center items-center mx-auto my-2 flex flex-col gap-y-2 shadow-[0_5px_5px_rgba(0,0,0,0.25)]">
+          <h2 class="text-xl font-semibold mx-auto text-center">Order Summary</h2>
+            <p id="total" class="quantity mx-auto text-lg font-semibold">Total:</p>
+            <p id="total-amount" class="price mx-auto">$1</p>
+            <button class="remove-button bg-blue-500 rounded-lg border-blue-600 border-b-4 px-3 py-1 justify-center text-center items-center hover:bg-blue-500/90 active:border-b-0 mx-auto"><a class="bg-blue-500 hover:bg-blue-500/90 text-center" href="#">Checkout</a></button>
+        </div>
+    </div>
+  </body>
+</html>
